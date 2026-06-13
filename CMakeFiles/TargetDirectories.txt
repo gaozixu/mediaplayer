@@ -1,0 +1,4 @@
+/home/alientek/ARM/03_lvgl_mediaplayer/CMakeFiles/rebuild_cache.dir
+/home/alientek/ARM/03_lvgl_mediaplayer/CMakeFiles/edit_cache.dir
+/home/alientek/ARM/03_lvgl_mediaplayer/CMakeFiles/distclean.dir
+/home/alientek/ARM/03_lvgl_mediaplayer/CMakeFiles/mediaplayer.dir
